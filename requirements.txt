@@ -1,0 +1,18 @@
+# 音声処理
+openai>=1.0.0
+pydub>=0.25.1
+
+# 動画編集
+moviepy>=1.0.3
+Pillow>=10.0.0
+
+# ユーティリティ
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# オプション: ローカルWhisper使用の場合
+# openai-whisper>=20230918
+
+# 必須: FFmpegがシステムにインストールされている必要があります
+# Ubuntu/Debian: sudo apt-get install ffmpeg
+# macOS: brew install ffmpeg

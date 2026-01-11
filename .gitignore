@@ -1,0 +1,34 @@
+# Environment
+.env
+venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+
+# Temporary files
+temp/
+*.tmp
+
+# Output
+output/*.mp4
+output/*.mov
+
+# Audio files (optional - コミットしたい場合はコメントアウト)
+audio/*.mp3
+audio/*.wav
+audio/*.m4a
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
